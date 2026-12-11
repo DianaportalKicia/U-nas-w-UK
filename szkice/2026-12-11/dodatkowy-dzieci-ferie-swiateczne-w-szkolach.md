@@ -5,7 +5,7 @@ kategoria: porady
 status: DO SPRAWDZENIA
 lead: "W Anglii terminy ferii nie są takie same wszędzie – zależą od lokalnej rady (council) lub od szkoły. Najpewniejsze źródło to strona Twojej szkoły."
 ---
-W Polsce ferie zimowe ustala ministerstwo. W Anglii terminy semestrów (terms) i przerw ustala zwykle lokalna rada, a szkoły typu academy mogą wprowadzać własne daty (stan na 11.12.2026). Rok szkolny ma trzy semestry; po jesiennym zaczynają się ferie świąteczne, trwające zwykle ok. dwóch tygodni.
+W Polsce ferie zimowe wyznacza rozporządzenie ministra, zależnie od województwa. W Anglii terminy semestrów (terms) i przerw w szkołach utrzymywanych ustala zwykle lokalna rada, a academies i free schools ustalają własne daty (stan na 11.12.2026). Rok szkolny ma trzy semestry; po jesiennym zaczynają się ferie świąteczne, trwające zwykle ok. dwóch tygodni.
 
 ## Jak sprawdzić termin?
 1. Wejdź na stronę szkoły – zakładka „Term dates”.
@@ -14,7 +14,7 @@ W Polsce ferie zimowe ustala ministerstwo. W Anglii terminy semestrów (terms) i
 4. Szkoły w Szkocji, Walii i Irlandii Północnej mają inne kalendarze niż w Anglii.
 
 ## Praktyczne wskazówki
-- Wyjazd do Polski w czasie roku szkolnego może być traktowany jako nieusprawiedliwiona nieobecność – o zgodę pytaj dyrektora z wyprzedzeniem.
+- Wyjazd do Polski w czasie roku szkolnego może być traktowany jako nieusprawiedliwiona nieobecność, a za nią grożą grzywny; zasady opisuje gov.uk/school-attendance-absence – o zgodę pytaj dyrektora z wyprzedzeniem.
 - Rezerwuj loty i bilety dopiero po sprawdzeniu terminu.
 
 <div class="co-to-znaczy">
